@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leann Chanthalangsi — Portfolio</title>
+  <meta name="description" content="Portfolio de Leann Chanthalangsi, étudiante en BTS Communication.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Polices de secours si The Seasons / Nourd ne sont pas installées sur l'ordinateur -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=44">
+</head>
+<body>
+
+  <!-- ============ BARRE DE NAVIGATION (reste visible au défilement) ============ -->
+  <header class="nav">
+    <a href="#accueil" class="nav__brand" aria-label="Retour en haut">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="nav__name">Leann Chanthalangsi</span>
+    </a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="#a-propos" data-section="a-propos">À propos</a>
+      <a href="#productions" data-section="productions">Productions</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ ACCUEIL ============ -->
+    <section id="accueil" class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Leann<span class="sparkles" aria-hidden="true"><svg class="sparkle sparkle--a" viewBox="0 0 100 100"><path d="M50 0C52 36 64 48 100 50C64 52 52 64 50 100C48 64 36 52 0 50C36 48 48 36 50 0Z"/></svg><svg class="sparkle sparkle--b" viewBox="0 0 100 100"><path d="M50 0C52 36 64 48 100 50C64 52 52 64 50 100C48 64 36 52 0 50C36 48 48 36 50 0Z"/></svg></span><br>Chanthalangsi</h1>
+        <div class="hero__cta">
+          <a href="#a-propos" class="btn btn--ghost">Me découvrir</a>
+          <a href="#productions" class="btn btn--light">Voir mes productions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section id="a-propos" class="section section--lavande">
+      <div class="wrap">
+        <h2 class="title">À propos</h2>
+
+        <div class="about">
+          <div class="about__parcours">
+            <h3>Mon parcours</h3>
+            <ul class="legend" aria-label="Légende">
+              <li class="legend--formation">Formations et diplômes</li>
+              <li class="legend--pro">Stages et expériences pro</li>
+              <li class="legend--autre">Autres expériences</li>
+            </ul>
+            <!-- Classes : t--formation / t--pro / t--autre · is-current = point plein (en cours) -->
+            <ol class="timeline">
+              <li class="t--pro">
+                <span class="timeline__year">Mars 2022</span>
+                <span class="timeline__label">Lagardère Paris Racing<br><small>Stage d'une semaine · Paris 16e</small></span>
+              </li>
+              <li class="t--formation">
+                <span class="timeline__year">2022 – 2023</span>
+                <span class="timeline__label">Seconde générale<br><small>Option cinéma audiovisuel · Lycée Bossuet, Meaux</small></span>
+              </li>
+              <li class="t--pro">
+                <span class="timeline__year">Juin 2023</span>
+                <span class="timeline__label">Parc Astérix<br><small>Stage d'une semaine · Plailly</small></span>
+              </li>
+              <li class="t--pro">
+                <span class="timeline__year">Juin 2023</span>
+                <span class="timeline__label">Puzzle Media<br><small>Stage d'une semaine · Malakoff</small></span>
+              </li>
+              <li class="t--autre">
+                <span class="timeline__year">Juillet 2023</span>
+                <span class="timeline__label">Service National Universel<br><small>Séjour de cohésion · Évreux</small></span>
+              </li>
+              <li class="t--formation">
+                <span class="timeline__year">2023 – 2024</span>
+                <span class="timeline__label">Première technologique STMG<br><small>Option cinéma audiovisuel · Lycée Bossuet, Meaux</small></span>
+              </li>
+              <li class="t--pro">
+                <span class="timeline__year">Février 2024</span>
+                <span class="timeline__label">Valtech<br><small>Stage d'une semaine · Paris 2e</small></span>
+              </li>
+              <li class="t--autre">
+                <span class="timeline__year">Avril – Mai 2024</span>
+                <span class="timeline__label">Service National Universel<br><small>Mission d'intérêt général · Mareuil-sur-Ourcq</small></span>
+              </li>
+              <li class="t--formation">
+                <span class="timeline__year">2024 – 2025</span>
+                <span class="timeline__label">Baccalauréat STMG<br><small>Spécialité mercatique · Lycée Bossuet, Meaux</small></span>
+              </li>
+              <li class="t--pro">
+                <span class="timeline__year">Juillet 2025</span>
+                <span class="timeline__label">Centre périscolaire Léo Lagrange<br><small>Expérience professionnelle d'un mois · Mareuil-sur-Ourcq</small></span>
+              </li>
+              <li class="t--formation is-current">
+                <span class="timeline__year">2025 – 2027</span>
+                <span class="timeline__label">BTS Communication<br><small>ISEFAC Paris · En cours</small></span>
+              </li>
+              <li class="t--pro is-current">
+                <span class="timeline__year">Depuis septembre 2025</span>
+                <span class="timeline__label">VisionZ<br><small>Alternance · Assistante community manager · Ivry-sur-Seine</small></span>
+              </li>
+              <li class="t--formation">
+                <span class="timeline__year">2027 – 2028</span>
+                <span class="timeline__label">Bachelor Événementiel<br><small>Projet de poursuite d'études</small></span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+        <!-- MOODBOARD : 7 colonnes de 3 photos (dossier images/moodboard). Chaque colonne répète ses 3 photos 4 fois pour la boucle. -->
+        <div class="mb">
+          <h2 class="mb__title">Moodboard</h2>
+          <div class="mb__stage" aria-label="Moodboard : photos personnelles">
+            <div class="mb__cols">
+              <div class="mb__col mb__col--down"><div class="mb__track"><img src="images/moodboard/mb-01.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-02.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-03.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-01.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-02.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-03.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-01.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-02.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-03.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-01.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-02.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-03.jpg" alt="" loading="lazy"></div></div>
+              <div class="mb__col mb__col--up"><div class="mb__track"><img src="images/moodboard/mb-04.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-05.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-06.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-04.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-05.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-06.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-04.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-05.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-06.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-04.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-05.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-06.jpg" alt="" loading="lazy"></div></div>
+              <div class="mb__col mb__col--down"><div class="mb__track"><img src="images/moodboard/mb-07.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-08.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-09.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-07.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-08.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-09.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-07.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-08.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-09.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-07.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-08.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-09.jpg" alt="" loading="lazy"></div></div>
+              <div class="mb__col mb__col--up"><div class="mb__track"><img src="images/moodboard/mb-10.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-11.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-12.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-10.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-11.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-12.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-10.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-11.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-12.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-10.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-11.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-12.jpg" alt="" loading="lazy"></div></div>
+              <div class="mb__col mb__col--down"><div class="mb__track"><img src="images/moodboard/mb-13.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-14.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-15.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-13.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-14.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-15.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-13.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-14.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-15.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-13.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-14.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-15.jpg" alt="" loading="lazy"></div></div>
+              <div class="mb__col mb__col--up"><div class="mb__track"><img src="images/moodboard/mb-16.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-17.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-18.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-16.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-17.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-18.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-16.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-17.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-18.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-16.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-17.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-18.jpg" alt="" loading="lazy"></div></div>
+              <div class="mb__col mb__col--down"><div class="mb__track"><img src="images/moodboard/mb-19.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-20.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-21.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-19.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-20.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-21.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-19.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-20.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-21.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-19.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-20.jpg" alt="" loading="lazy"><img src="images/moodboard/mb-21.jpg" alt="" loading="lazy"></div></div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- ============ PRODUCTIONS ============ -->
+    <section id="productions" class="section section--lavande">
+      <div class="wrap">
+        <h2 class="title title--indigo">Productions</h2>
+
+        <div class="filters" role="tablist" aria-label="Filtrer les productions">
+          <button class="filter is-active" data-filter="all">Tout</button>
+          <button class="filter" data-filter="print">Production print</button>
+          <button class="filter" data-filter="video">Production audiovisuelle</button>
+          <button class="filter" data-filter="social">Réseaux sociaux</button>
+          <button class="filter" data-filter="brand">Image de marque</button>
+        </div>
+        <!--
+          ===== PRODUCTIONS : un projet = un écran =====
+          POUR MODIFIER UN PROJET : remplace les « À compléter » dans <dl class="project__specs">.
+          POUR AJOUTER UN PROJET : copie un bloc <article class="project"> ... </article> et change :
+            - data-cat : print | video | social | brand (sert aux filtres)
+            - les <img> dans project__media (dossier images/)
+            - le titre (nom de l'annonceur), le texte, les infos et les logiciels
+          Le grammage n'est demandé que pour les productions print.
+        -->
+        <div class="projects">
+
+          <article class="project" data-cat="print">
+            <div class="project__media project__media--8 project__media--cartes">
+              <img class="c-2" src="images/casa-livia/carnets.png" alt="Carnets Casa Livia">
+              <img class="c-2" src="images/casa-livia/cartes-visite.png" alt="Cartes de visite Casa Livia">
+              <img class="c-2" src="images/casa-livia/sous-verres.png" alt="Sous-verres Casa Livia">
+              <img class="c-2" src="images/casa-livia/enseigne.jpg" alt="Enseigne Casa Livia">
+              <img class="c-2" src="images/casa-livia/serviette.png" alt="Serviette Casa Livia">
+              <img class="c-2" src="images/casa-livia/stylos.png" alt="Stylos Casa Livia">
+              <img class="c-3 left" src="images/casa-livia/menu.jpg" alt="Menu Casa Livia">
+              <img class="c-3" src="images/casa-livia/t-shirts.png" alt="T-shirts Casa Livia">
+            </div>
+            <div class="project__info">
+              <span class="tag">Production print</span>
+              <h3 class="project__title">Casa Livia</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif / conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Urbains, entre 25 et 35 ans</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#2D320B"></i>#2D320B</span><span class="swatch"><i style="background:#45582C"></i>#45582C</span><span class="swatch"><i style="background:#8FA671"></i>#8FA671</span><span class="swatch"><i style="background:#A4876B"></i>#A4876B</span><span class="swatch"><i style="background:#DAD0C2"></i>#DAD0C2</span><span class="swatch"><i style="background:#F8F3EB"></i>#F8F3EB</span></dd></div>
+                <div><dt>Typographie</dt><dd>Tempting Regular, Libre Baskerville</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="print">
+            <div class="project__media project__media--fairepart project__media--cartes">
+              <img src="images/mariage/faire-part-recto-v2.jpg" alt="Faire-part de mariage, recto">
+              <img src="images/mariage/faire-part-verso-v2.jpg" alt="Faire-part de mariage, verso">
+            </div>
+            <div class="project__info">
+              <span class="tag">Production print</span>
+              <h3 class="project__title">Nathalie Oliveira &amp; Joseph Chanthalangsi</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif / conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Entre 30 et 45 ans</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#B10820"></i>#B10820</span><span class="swatch"><i style="background:#000000"></i>#000000</span><span class="swatch"><i style="background:#FFFFFF"></i>#FFFFFF</span></dd></div>
+                <div><dt>Typographie</dt><dd>More Sugar, Benedict</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="print">
+            <div class="project__media project__media--1 project__media--solo project__media--cartes">
+              <img src="images/mois-sans-tabac-affiche.jpg" alt="Alliance contre le tabac × Mois sans tabac">
+            </div>
+            <div class="project__info">
+              <span class="tag">Production print</span>
+              <h3 class="project__title">Alliance contre le tabac × Mois sans tabac</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Les fumeurs, entre 20 et 45 ans</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#000000"></i>#000000</span><span class="swatch"><i style="background:#848485"></i>#848485</span><span class="swatch"><i style="background:#FFFFFF"></i>#FFFFFF</span></dd></div>
+                <div><dt>Typographie</dt><dd>Arial</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/after-effects.png" alt="After Effects" title="After Effects"></li><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li><li class="tool-icon"><img src="images/logiciels/chatgpt.png" alt="ChatGPT" title="ChatGPT"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="print">
+            <div class="project__media project__media--sos project__media--cartes">
+              <img src="images/sos-villages/affiche-portrait.jpg" alt="Mlle Pitch × SOS Villages d'Enfants, format portrait">
+              <img src="images/sos-villages/affiche-paysage.jpg" alt="Mlle Pitch × SOS Villages d'Enfants, format paysage">
+            </div>
+            <div class="project__info">
+              <span class="tag">Production print</span>
+              <h3 class="project__title">Mlle Pitch × SOS Villages d'Enfants</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Urbains, entre 30 et 45 ans</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#009BE4"></i>#009BE4</span><span class="swatch"><i style="background:#FFFFFF"></i>#FFFFFF</span></dd></div>
+                <div><dt>Typographie</dt><dd>League Spartan</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/chatgpt.png" alt="ChatGPT" title="ChatGPT"></li><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="print">
+            <div class="project__media project__media--noa project__media--cartes">
+              <img class="noa-recto" src="images/noa/pochette-recto.jpg" alt="Pochette vinyle, recto">
+              <img class="noa-verso" src="images/noa/pochette-verso.jpg" alt="Pochette vinyle, verso">
+              <img src="images/noa/macaron-face-a.jpg" alt="Macaron face A">
+              <img src="images/noa/macaron-face-b.jpg" alt="Macaron face B">
+            </div>
+            <div class="project__info">
+              <span class="tag">Production print</span>
+              <h3 class="project__title">Noa Chanthalangsi</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif / affectif</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#000000"></i>#000000</span><span class="swatch"><i style="background:#8E8D93"></i>#8E8D93</span><span class="swatch"><i style="background:#D1D2CD"></i>#D1D2CD</span><span class="swatch"><i style="background:#FFFFFF"></i>#FFFFFF</span></dd></div>
+                <div><dt>Typographie</dt><dd>29LT Bukra Wide, Archivo Black</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="print">
+            <div class="project__media project__media--cirkus project__media--cartes">
+              <img src="images/cirkus/page-1.jpg" alt="Publireportage Le Cirkus, page 1">
+              <img src="images/cirkus/page-2.jpg" alt="Publireportage Le Cirkus, page 2">
+            </div>
+            <div class="project__info">
+              <span class="tag">Production print</span>
+              <h3 class="project__title">Le Cirkus</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif / conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Habitants de la Seine-et-Marne, entre 40 et 55 ans</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#E0DDCF"></i>#E0DDCF</span><span class="swatch"><i style="background:#CBC9BB"></i>#CBC9BB</span><span class="swatch"><i style="background:#817E75"></i>#817E75</span><span class="swatch"><i style="background:#262427"></i>#262427</span></dd></div>
+                <div><dt>Typographie</dt><dd>Noto Serif, Libra Serif Modern</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="print">
+            <div class="project__media project__media--1 project__media--solo project__media--cartes">
+              <img src="images/redbull-affiche.jpg" alt="Keith Haring × Red Bull">
+            </div>
+            <div class="project__info">
+              <span class="tag">Production print</span>
+              <h3 class="project__title">Keith Haring × Red Bull</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif</dd></div>
+                <div><dt>Cibles</dt><dd>Jeunes actifs, entre 18 et 30 ans</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#003088"></i>#003088</span><span class="swatch"><i style="background:#F40142"></i>#F40142</span><span class="swatch"><i style="background:#F7D608"></i>#F7D608</span><span class="swatch"><i style="background:#FFFFFF"></i>#FFFFFF</span></dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/chatgpt.png" alt="ChatGPT" title="ChatGPT"></li><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="video">
+            <div class="project__media project__media--embed">
+              <a class="video-card" href="https://drive.google.com/file/d/1nYsbGL6uMH59tP28o-Ccm7_04VXNy3HC/view?usp=sharing" target="_blank" rel="noopener" aria-label="Regarder la vidéo Visionz sur Google Drive">
+                <img src="images/visionz.jpg" alt="Vidéo Visionz">
+                <span class="video-card__play" aria-hidden="true">▶</span>
+              </a>
+            </div>
+            <div class="project__info">
+              <span class="tag">Production audiovisuelle</span>
+              <h3 class="project__title">Visionz</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif / affectif / conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Artistes, entre 25 et 35 ans</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/premiere-pro.png" alt="Premiere Pro" title="Premiere Pro"></li></ul>
+            </div>
+          </article>
+
+
+          <article class="project" data-cat="video">
+            <div class="project__media project__media--embed">
+              <a class="video-card" href="https://drive.google.com/file/d/1oB2WOvktkmE7MSEZnUq8Fs2KTaN-SQGK/view?usp=sharing" target="_blank" rel="noopener" aria-label="Regarder La Vie sur Google Drive">
+                <img src="images/la-vie-vignette.jpg" alt="La Vie">
+                <span class="video-card__play" aria-hidden="true">▶</span>
+              </a>
+            </div>
+            <div class="project__info">
+              <span class="tag">Production audiovisuelle</span>
+              <h3 class="project__title">La Vie</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif / affectif / conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Personnes soucieuses de leur alimentation, entre 20 et 35 ans</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/premiere-pro.png" alt="Premiere Pro" title="Premiere Pro"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="video">
+            <div class="project__media project__media--embed">
+              <a class="video-card" href="https://drive.google.com/file/d/1V8MJkj1alzzCerGOOoTIn3PSv1YiNCvu/view?usp=sharing" target="_blank" rel="noopener" aria-label="Regarder Yours sur Google Drive">
+                <img src="images/yours-vignette.jpg" alt="Yours">
+                <span class="video-card__play" aria-hidden="true">▶</span>
+              </a>
+            </div>
+            <div class="project__info">
+              <span class="tag">Production audiovisuelle</span>
+              <h3 class="project__title">Yours</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif / affectif / conatif</dd></div>
+                <div><dt>Cibles</dt><dd>Jeunes, entre 18 et 30 ans</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/capcut.png" alt="CapCut" title="CapCut"></li></ul>
+            </div>
+          </article>
+          <article class="project" data-cat="video">
+            <div class="project__media project__media--vlogs">
+              <a class="video-card" href="https://drive.google.com/file/d/1XyT7NhCHgCRxfZmU4go7IdopQ-_ca96v/view?usp=sharing" target="_blank" rel="noopener" aria-label="Regarder le vlog en scooter dans Paris sur Google Drive">
+                <img src="images/vlog-scooter.jpg" alt="le vlog en scooter dans Paris">
+                <span class="video-card__play" aria-hidden="true">▶</span>
+              </a>
+              <a class="video-card" href="https://drive.google.com/file/d/1xvvSGrIIUHrQZyp4GtHnk3ixzr8IxdQe/view?usp=sharing" target="_blank" rel="noopener" aria-label="Regarder le vlog Ski Break Devoluy sur Google Drive">
+                <img src="images/vlog-ski.jpg" alt="le vlog Ski Break Devoluy">
+                <span class="video-card__play" aria-hidden="true">▶</span>
+              </a>
+            </div>
+            <div class="project__info">
+              <span class="tag">Production audiovisuelle</span>
+              <h3 class="project__title">Leann Chanthalangsi</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Affectif</dd></div>
+                <div><dt>Cibles</dt><dd>Jeunes, entre 16 et 25 ans</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/premiere-pro.png" alt="Premiere Pro" title="Premiere Pro"></li></ul>
+            </div>
+          </article>
+
+          <article class="project project--large" data-cat="social">
+            <div class="project__media project__media--linkedin project__media--cartes">
+              <img src="images/linkedin/post-outils.jpg" alt="Post LinkedIn : les outils utilisés en alternance">
+              <img src="images/linkedin/post-pubs-metro.jpg" alt="Post LinkedIn : les pubs dans le métro">
+              <img src="images/linkedin/post-snu.jpg" alt="Post LinkedIn : le séjour de cohésion du SNU">
+            </div>
+            <div class="project__info">
+              <span class="tag">Réseaux sociaux</span>
+              <h3 class="project__title">Leann Chanthalangsi</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif</dd></div>
+                <div><dt>Cibles</dt><dd>Travailleurs, entre 25 et 40 ans</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/linkedin.png" alt="LinkedIn" title="LinkedIn"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="social">
+            <div class="project__media project__media--op2r">
+              <video class="op-reel" src="images/on-parle-2-rap/reel.mp4" poster="images/on-parle-2-rap/reel-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Reel On Parle 2 Rap"></video>
+              <div class="op-rows">
+                <div class="op-row">
+                  <img class="op-profil" src="images/on-parle-2-rap/profil.jpg" alt="Profil Instagram onparle2rap">
+                  <img class="op-slide" src="images/on-parle-2-rap/carrousel-1.jpg" alt="Carrousel On Parle 2 Rap, visuel 1">
+                </div>
+                <div class="op-row">
+                  <img class="op-slide" src="images/on-parle-2-rap/carrousel-2.jpg" alt="Carrousel On Parle 2 Rap, visuel 2">
+                  <img class="op-slide" src="images/on-parle-2-rap/carrousel-3.jpg" alt="Carrousel On Parle 2 Rap, visuel 3">
+                  <img class="op-slide" src="images/on-parle-2-rap/carrousel-4.jpg" alt="Carrousel On Parle 2 Rap, visuel 4">
+                  <img class="op-slide" src="images/on-parle-2-rap/carrousel-5.jpg" alt="Carrousel On Parle 2 Rap, visuel 5">
+                </div>
+              </div>
+            </div>
+            <div class="project__info">
+              <span class="tag">Réseaux sociaux</span>
+              <h3 class="project__title">On Parle 2 Rap</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif</dd></div>
+                <div><dt>Cibles</dt><dd>Jeunes, entre 16 et 25 ans</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/instagram.png" alt="Instagram" title="Instagram"></li><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li><li class="tool-icon"><img src="images/logiciels/capcut.png" alt="CapCut" title="CapCut"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="brand">
+            <div class="project__media project__media--charte project__media--cartes">
+              <img src="images/casa-livia/charte/page-01.jpg" alt="Charte graphique Casa Livia : couverture">
+              <img src="images/casa-livia/charte/page-03.jpg" alt="Charte graphique Casa Livia : le logo originel">
+              <img src="images/casa-livia/charte/page-04.jpg" alt="Charte graphique Casa Livia : déclinaison du logo">
+              <img src="images/casa-livia/charte/page-05.jpg" alt="Charte graphique Casa Livia : zone de protection du logo">
+              <img src="images/casa-livia/charte/page-06.jpg" alt="Charte graphique Casa Livia : les couleurs">
+              <img src="images/casa-livia/charte/page-07.jpg" alt="Charte graphique Casa Livia : typographies">
+              <img src="images/casa-livia/charte/page-08.jpg" alt="Charte graphique Casa Livia : iconographie">
+              <img src="images/casa-livia/charte/page-09.jpg" alt="Charte graphique Casa Livia : règles d'utilisation et interdits">
+              <img src="images/casa-livia/charte/page-10.jpg" alt="Charte graphique Casa Livia : moodboard">
+            </div>
+            <div class="project__info">
+              <span class="tag">Image de marque</span>
+              <h3 class="project__title">Casa Livia</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#2D320B"></i>#2D320B</span><span class="swatch"><i style="background:#45582C"></i>#45582C</span><span class="swatch"><i style="background:#8FA671"></i>#8FA671</span><span class="swatch"><i style="background:#A4876B"></i>#A4876B</span><span class="swatch"><i style="background:#DAD0C2"></i>#DAD0C2</span><span class="swatch"><i style="background:#F8F3EB"></i>#F8F3EB</span></dd></div>
+                <div><dt>Typographie</dt><dd>Tempting Regular, Libre Baskerville</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="brand">
+            <div class="project__media project__media--tesla project__media--cartes">
+              <img src="images/tesla/logo.png" alt="Logo Tesla">
+              <img src="images/tesla/voiture-avant.jpg" alt="Logo Tesla sur l’avant de la voiture">
+            </div>
+            <div class="project__info">
+              <span class="tag">Image de marque</span>
+              <h3 class="project__title">Tesla</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#000000"></i>#000000</span><span class="swatch"><i style="background:#6B6B6C"></i>#6B6B6C</span><span class="swatch"><i style="background:#B8BBC1"></i>#B8BBC1</span><span class="swatch"><i style="background:#FFFFFF"></i>#FFFFFF</span></dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/chatgpt.png" alt="ChatGPT" title="ChatGPT"></li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-cat="brand">
+            <div class="project__media project__media--1 project__media--solo project__media--cartes">
+              <img src="images/charte-leann.jpg" alt="Charte graphique de Léann Chanthalangsi">
+            </div>
+            <div class="project__info">
+              <span class="tag">Image de marque</span>
+              <h3 class="project__title">Léann Chanthalangsi</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches"><span class="swatch"><i style="background:#43042C"></i>Violet auburn #43042C</span><span class="swatch"><i style="background:#DFD5F2"></i>Lavande #DFD5F2</span><span class="swatch"><i style="background:#230972"></i>Bleu indigo #230972</span></dd></div>
+                <div><dt>Typographie</dt><dd>The Seasons, Nourd Medium, Nourd Light</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+          <article class="project" data-cat="brand">
+            <div class="project__media project__media--1 project__media--solo project__media--cartes">
+              <img class="smaller-solo" src="images/on-parle-2-rap/logo.jpg" alt="Logo On Parle 2 Rap">
+            </div>
+            <div class="project__info">
+              <span class="tag">Image de marque</span>
+              <h3 class="project__title">On Parle 2 Rap</h3>
+              <dl class="project__specs">
+                <div><dt>Objectifs</dt><dd>Cognitif</dd></div>
+                <div><dt>Couleurs</dt><dd class="swatches swatches--grid"><span class="swatch"><i style="background:#0B163E"></i>#0B163E</span><span class="swatch"><i style="background:#DDAFBF"></i>#DDAFBF</span><span class="swatch"><i style="background:#E5E2D6"></i>#E5E2D6</span></dd></div>
+                <div><dt>Typographie</dt><dd>TAN Nimbus</dd></div>
+              </dl>
+              <p class="project__label">Logiciels</p>
+              <ul class="tools"><li class="tool-icon"><img src="images/logiciels/canva.png" alt="Canva" title="Canva"></li></ul>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Bouton de retour en haut de la section Productions -->
+        <div class="back-top">
+          <a href="#productions" class="btn btn--indigo">↑ Retour en haut des productions</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="logo logo--light" aria-hidden="true"></span>
+    <p>Leann Chanthalangsi · BTS Communication</p>
+  </footer>
+
+  <!-- Fenêtre d'agrandissement d'un projet -->
+  <dialog class="lightbox" aria-label="Détail du projet">
+    <button class="lightbox__close" aria-label="Fermer">×</button>
+    <div class="lightbox__media"></div>
+    <div class="lightbox__info"></div>
+  </dialog>
+
+  <script src="script.js?v=12"></script>
+</body>
+</html>
